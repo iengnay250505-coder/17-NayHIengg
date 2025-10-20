@@ -54,11 +54,25 @@ def search_student(search_name):
     - In ra thông tin của các sinh viên tìm thấy (theo định dạng như hàm print_student_list).
     - Nếu không tìm thấy, in ra "Khong tim thay sinh vien nao.".
     """
+    def search_student(search_name):
+    """
+    YÊU CẦU 3: Hoàn thiện hàm này.
+    ...
+    """
     ### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
-    pass # Xóa dòng này khi bạn viết code
+    print("--- KET QUA TIM KIEM ---")
+    found_students = []
+    search_lower = search_name.lower() # Để tìm kiếm không phân biệt hoa thường
 
-# --- Phần thực thi chính để kiểm tra ---
-# Sinh viên không cần chỉnh sửa phần này.
+    for student in student_list:
+        if search_lower in student['name'].lower():
+            found_students.append(student)
+
+    if not found_students: # Nếu danh sách tìm thấy rỗng
+        print("Khong tim thay sinh vien nao.")
+    else:
+        for student in found_students:
+            print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
 if __name__ == "__main__":
     print("--- CHUONG TRINH QUAN LY SINH VIEN ---")
     
