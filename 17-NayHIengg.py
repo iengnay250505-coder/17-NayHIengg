@@ -33,9 +33,18 @@ def print_student_list():
     - Nếu không, duyệt qua `student_list` và in thông tin mỗi sinh viên
       trên một dòng theo định dạng: " - Ten: [Họ tên], Nam sinh: [Năm sinh], Dia chi: [Địa chỉ]"
     """
+   def print_student_list():
+    """
+    YÊU CẦU 2: Hoàn thiện hàm này.
+    ...
+    """
     ### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
-    pass # Xóa dòng này khi bạn viết code
-
+    print("--- DANH SACH SINH VIEN ---")
+    if not student_list: # Kiểm tra nếu danh sách rỗng
+        print("Danh sach trong.")
+    else:
+        for student in student_list:
+            print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
 def search_student(search_name):
     """
     YÊU CẦU 3: Hoàn thiện hàm này.
