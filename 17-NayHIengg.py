@@ -1,20 +1,11 @@
-# student_manager.py
 
-# Danh sách để lưu thông tin các sinh viên.
-# Mỗi sinh viên là một dictionary.
-student_list = []
 
 def add_student(name, year_of_birth, address):
     """
     YÊU CẦU 1: Hoàn thiện hàm này.
     - Tạo một dictionary để lưu thông tin sinh viên.
     - Thêm dictionary đó vào danh sách `student_list`.
-    - In ra thông báo "Da them sinh  vien <ten> thanh cong."
-    """
-   def add_student(name, year_of_birth, address):
-    """
-    YÊU CẦU 1: Hoàn thiện hàm này.
-    ...
+    - In ra thông báo "Da them sinh vien <ten> thanh cong."
     """
     ### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
     student = {
@@ -24,7 +15,6 @@ def add_student(name, year_of_birth, address):
     }
     student_list.append(student)
     print(f"Da them sinh vien {name} thanh cong.")
-
 def print_student_list():
     """
     YÊU CẦU 2: Hoàn thiện hàm này.
@@ -33,11 +23,6 @@ def print_student_list():
     - Nếu không, duyệt qua `student_list` và in thông tin mỗi sinh viên
       trên một dòng theo định dạng: " - Ten: [Họ tên], Nam sinh: [Năm sinh], Dia chi: [Địa chỉ]"
     """
-   def print_student_list():
-    """
-    YÊU CẦU 2: Hoàn thiện hàm này.
-    ...
-    """
     ### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
     print("--- DANH SACH SINH VIEN ---")
     if not student_list: # Kiểm tra nếu danh sách rỗng
@@ -45,7 +30,8 @@ def print_student_list():
     else:
         for student in student_list:
             print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
-def search_student(search_name):
+    """
+   def search_student(search_name):
     """
     YÊU CẦU 3: Hoàn thiện hàm này.
     - In ra tiêu đề "--- KET QUA TIM KIEM ---".
@@ -53,11 +39,6 @@ def search_student(search_name):
       chứa `search_name`.
     - In ra thông tin của các sinh viên tìm thấy (theo định dạng như hàm print_student_list).
     - Nếu không tìm thấy, in ra "Khong tim thay sinh vien nao.".
-    """
-    def search_student(search_name):
-    """
-    YÊU CẦU 3: Hoàn thiện hàm này.
-    ...
     """
     ### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
     print("--- KET QUA TIM KIEM ---")
@@ -67,12 +48,16 @@ def search_student(search_name):
     for student in student_list:
         if search_lower in student['name'].lower():
             found_students.append(student)
-
+    
     if not found_students: # Nếu danh sách tìm thấy rỗng
         print("Khong tim thay sinh vien nao.")
     else:
         for student in found_students:
             print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
+
+
+# --- Phần thực thi chính để kiểm tra ---
+# Sinh viên không cần chỉnh sửa phần này.
 if __name__ == "__main__":
     print("--- CHUONG TRINH QUAN LY SINH VIEN ---")
     
